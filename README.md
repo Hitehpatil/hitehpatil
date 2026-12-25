@@ -1,16 +1,17 @@
 <div align="center">
 
-<a href="https://github.com/Hitehpatil/hitehpatil">
-  <img src="https://github.com/Hitehpatil/hitehpatil/blob/main/assets/banner.png?raw=true" alt="Hitesh Patil AI and systems banner" width="100%" />
+<a href="https://hitesh-patil-port.netlify.app/">
+  <img src="https://raw.githubusercontent.com/Hitehpatil/hitehpatil/main/assets/banner.png" alt="Hitesh Patil — AI Agents, Full-Stack Systems & Data Analytics" width="100%" />
 </a>
 
 # Hitesh Patil
 **AI Agents & MCP Systems · Full-Stack Engineering · SQL & BI Analytics**
 
-<img src="https://github.com/Hitehpatil/hitehpatil/blob/main/assets/ai-core.gif?raw=true" alt="Animated AI agent core" width="220" />
+<img src="https://raw.githubusercontent.com/Hitehpatil/hitehpatil/main/assets/ai-core.png" alt="AI Agent Core" width="180" />
 
 <br />
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=netlify&logoColor=white)](https://hitesh-patil-port.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hitesh-patil-49aa13265/)
 [![LeetCode](https://img.shields.io/badge/LeetCode_247+-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/hiteshPatil12/)
 [![Email](https://img.shields.io/badge/Email-patil.h9560%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patil.h9560@gmail.com)
