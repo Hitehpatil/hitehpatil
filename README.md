@@ -1,32 +1,96 @@
-<h1 align="center">Hi 👋, I'm HItesh patil</h1>
-<h3 align="center">A passionate web developer from India</h3>
-<img align = "right" alt = "coding" width = "400" src="https://media4.giphy.com/media/QDjpIL6oNCVZ4qzGs7/200w.webp?cid=ecf05e473aem3nxhptyj5dvbfbxots0j26z3vbsqghqzlyx6&ep=v1_gifs_search&rid=200w.webp&ct=g">
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=hitehpatil&label=Profile%20views&color=0e75b6&style=flat" alt="hitehpatil" /> </p>
+# Hi, I'm Hitesh Patil
 
-- 👨‍💻 All of my projects are available at [https://github.com/Hitehpatil/hitesh-patil-port-folio.git](https://github.com/Hitehpatil/hitesh-patil-port-folio.git)
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=1F6FEB&center=true&vCenter=true&width=720&lines=AI+Engineer+%7C+LLM+Agents+%26+MCP+Servers;Full-Stack+Developer+%7C+React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+FastAPI;Data+Analytics+%7C+SQL+%E2%80%A2+Power+BI+%E2%80%A2+Python;4%C3%97+Hackathon+Winner+%E2%80%A2+Ex-Unity+Small+Finance+Bank" alt="Typing SVG" />
+</a>
 
-- 📫 How to reach me **patil.h9560@gmail.com**
+<br />
 
-- ⚡ Fun fact **I am more funny than you.**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hitesh-patil-49aa13265/)
+[![LeetCode](https://img.shields.io/badge/LeetCode_247+-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/hiteshPatil12/)
+[![Email](https://img.shields.io/badge/Email-patil.h9560%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patil.h9560@gmail.com)
+[![Location](https://img.shields.io/badge/Pune%2C%20India-111827?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/hitesh_patil" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="hitesh_patil" height="30" width="40" /></a>
-<a href="https://twitter.com/hitesh patil" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="hitesh patil" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/hitesh patil" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hitesh patil" height="30" width="40" /></a>
-<a href="https://kaggle.com/hiteshpatil@123" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="hiteshpatil@123" height="30" width="40" /></a>
-<a href="https://fb.com/htesh patil" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="htesh patil" height="30" width="40" /></a>
-<a href="https://instagram.com/hitesh_patil_9100" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="hitesh_patil_9100" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/movitional_video" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="movitional_video" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/@patil_hp9560" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="@patil_hp9560" height="30" width="40" /></a>
-</p>
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hitehpatil&show_icons=true&locale=en&layout=compact" alt="hitehpatil" /></p>
+### About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=hitehpatil&show_icons=true&locale=en" alt="hitehpatil" /></p>
+- **AI & Full-Stack Software Engineer** (`B.Tech IT, 2026 — NMIMS Shirpur, CGPA 8.4/10`), focused on shipping reliable production AI and web systems.
+- **Unity Small Finance Bank (Jan–Sep 2026 | Intern → Full-Time GET):** Built an **OpenAI Whisper + AWS SageMaker** NLP pipeline on **10,000+ call recordings (500+ hrs)** with PII masking, automated **ITSM reporting** (saving **3–4 days/cycle**), delivered an **SVP executive dashboard** (Power BI & QuickSight), and developed **WhatsApp Banking** REST APIs with PostgreSQL.
+- **D Note (Oct–Dec 2026 | Freelance Developer):** Built, launched, and maintained the company's production website across frontend and backend layers.
+- **Actively looking** for **AI Engineer**, **Full-Stack / SDE**, **Data Analyst**, or **Frontend Developer** roles.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=hitehpatil&" alt="hitehpatil" /></p>
+---
+
+### Featured Projects
+
+| Project | Highlights | Stack | Links |
+|---|---|---|---|
+| **Twiggy Genie** | Streamable HTTP **MCP server** (8 tools), **Gemini + Groq failover**, prompt-injection firewall, Indian allergen aliases, **38/40 (95%) eval success**, **0 violations**, 15 pytest tests | `Python` `FastAPI` `MCP` `PostgreSQL` | [Repo](https://github.com/Hitehpatil/twiggy-genie) • [Live Demo](https://twiggy-genie-af26.onrender.com) |
+| **Skill Verification Platform** | Timed tests (`1 min/question`) across **10+ tech stacks**, real-time **Gemini API** question generation, JWT auth, analytics, leaderboards & auto PDF certificates (`>90%`) | `React` `Node.js` `MongoDB` `Gemini API` | [Live Demo](https://skills-verification.netlify.app/) *(make repo public & link)* |
+| **Smart Expense Management** | Responsive full-stack expense tracker with JWT auth, CRUD workflows, Prisma/PostgreSQL schema, filtering & Chart.js analytics | `Next.js` `Express` `Prisma` `PostgreSQL` | [Repo](https://github.com/Hitehpatil/AI-powered-Smart-Expense-Management) • [Live Demo](https://ai-powered-smart-expense-management.vercel.app) |
+| **Aspect Extraction (AETM)** | **Multi-Task DistilBERT** trained on **57,000 Kaggle reviews** to jointly predict product aspect & explicit/implicit type (**99.05% acc, 98.87% macro F1**) | `PyTorch` `Hugging Face` `DistilBERT` | [Repo](https://github.com/Hitehpatil/Aspeect-Extraction-) • [Dataset](https://www.kaggle.com/datasets/hiteshpatil/electronicreview) |
+| **Power BI Business Dashboard** | Interactive BI report with Power Query ETL, relational data modeling, DAX KPI measures, dynamic slicers & drill-down trends | `Power BI` `DAX` `Power Query` | [Repo](https://github.com/Hitehpatil/Dashboard) |
+| **IPL Relational Database** | Normalized ER & relational schema modeling teams, players & matches in MySQL with analytical SQL queries | `MySQL` `SQL` `MongoDB` `DBMS` | [Repo](https://github.com/Hitehpatil/IPL_DATABASES_DBMS) |
+
+---
+
+### Tech Stack
+
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=postgresql&logoColor=white)
+
+**AI / ML & LLM Engineering**  
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Gemini](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![OpenAI Whisper](https://img.shields.io/badge/OpenAI%20Whisper-412991?style=flat-square&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP%20Server-111827?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+**Full-Stack & Web**  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+
+**Data, BI & Databases**  
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**Cloud & Tools**  
+![AWS](https://img.shields.io/badge/AWS-S3%20%7C%20SageMaker%20%7C%20QuickSight-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+
+---
+
+### Highlights & Achievements
+
+- **4× Hackathon Winner (2024–2026)** across intra- and inter-college software & AI hackathons
+- **Finalist — Nomura Kakushin Hackathon (2025)** & **Zoho CliqTrix Hackathon (2025)**
+- **247+ LeetCode Problems Solved** (Arrays, Strings, Trees, Graphs, Dynamic Programming)
+- **AWS Academy Graduate** — Cloud Architecting (60 hrs)
+
+---
+
+<div align="center">
+  <sub>Open to full-time roles & interesting collaborations — feel free to reach out on <a href="https://www.linkedin.com/in/hitesh-patil-49aa13265/">LinkedIn</a> or <a href="mailto:patil.h9560@gmail.com">email</a>.</sub>
+</div>
