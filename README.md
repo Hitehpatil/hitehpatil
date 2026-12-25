@@ -41,7 +41,7 @@
 | Build | What It Does | Stack | Links |
 |---|---|---|---|
 | **Twiggy Genie** | Streamable HTTP MCP server (8 tools), Gemini/Groq failover, Indian allergen aliases, 15 pytest tests | `Python` `FastAPI` `MCP` `PostgreSQL` | [Repo](https://github.com/Hitehpatil/twiggy-genie) · [Demo](https://twiggy-genie-af26.onrender.com) |
-| **Skill Verification Platform** | Timed 10+ stack tests, live Gemini question generation, leaderboards & >90% PDF certificates | `React` `Node.js` `MongoDB` `Gemini` | [Demo](https://skills-verification.netlify.app/) |
+| **Skill Verification Platform** | Timed 10+ stack tests, live Gemini question generation, leaderboards & >90% PDF certificates | `React` `Node.js` `MongoDB` `Gemini` | [Repo](https://github.com/Hitehpatil/skill-verification-platform) · [Demo](https://skills-verification.netlify.app/) |
 | **Smart Expense Management** | JWT auth, CRUD workflows, Prisma/PostgreSQL schema, Chart.js analytics | `Next.js` `Express` `Prisma` `PostgreSQL` | [Repo](https://github.com/Hitehpatil/AI-powered-Smart-Expense-Management) · [Demo](https://ai-powered-smart-expense-management.vercel.app) |
 | **Aspect Extraction (AETM)** | Joint aspect & explicit/implicit sentiment heads on 57K reviews | `PyTorch` `Hugging Face` `DistilBERT` | [Repo](https://github.com/Hitehpatil/Aspeect-Extraction-) · [Data](https://www.kaggle.com/datasets/hiteshpatil/electronicreview) |
 | **BI & SQL Suite** | Power BI ETL/DAX dashboard + normalized MySQL IPL schema | `Power BI` `DAX` `MySQL` `SQL` | [BI Repo](https://github.com/Hitehpatil/Dashboard) · [SQL Repo](https://github.com/Hitehpatil/IPL_DATABASES_DBMS) |
