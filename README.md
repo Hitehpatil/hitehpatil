@@ -1,9 +1,5 @@
 <div align="center">
 
-<a href="https://hitesh-patil-port.netlify.app/">
-  <img src="https://raw.githubusercontent.com/Hitehpatil/hitehpatil/main/assets/banner.png" alt="Hitesh Patil: AI Agents, Full-Stack Systems and Data Analytics" width="100%" />
-</a>
-
 # Hi, I'm Hitesh Patil 👋
 
 ### AI Agents & MCP · Full-Stack Engineering · SQL & BI Analytics
