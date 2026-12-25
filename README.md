@@ -1,7 +1,13 @@
 <div align="center">
 
+<img src="./assets/banner.png" alt="Hitesh Patil AI and systems banner" width="100%" />
+
 # Hitesh Patil
 **AI Agents & MCP Systems · Full-Stack Engineering · SQL & BI Analytics**
+
+<img src="./assets/ai-core.gif" alt="Animated AI agent core" width="220" />
+
+<br />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hitesh-patil-49aa13265/)
 [![LeetCode](https://img.shields.io/badge/LeetCode_247+-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/hiteshPatil12/)
@@ -46,5 +52,3 @@
 
 - **Core Stack:** Python, Java, JavaScript, SQL · PyTorch, Hugging Face, MCP, Whisper · React, Next.js, Node.js, FastAPI, Prisma · PostgreSQL, MySQL, MongoDB · AWS (S3, SageMaker, QuickSight), Vercel, Render
 - **Credentials:** B.Tech IT '26 (NMIMS Shirpur, 8.4 CGPA) · 4× Hackathon Winner · Nomura Kakushin '25 & Zoho CliqTrix '25 Finalist · 247+ LeetCode · AWS Academy Cloud Architecting (60 hrs)
-
-<FollowUp message="Want to polish this further?" label="Add a pinned-repo architecture diagram for Twiggy Genie" query="Create a clean architecture diagram description and README snippet for Twiggy Genie's MCP server, Gemini/Groq failover, and prompt-injection firewall." />
