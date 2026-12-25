@@ -1,11 +1,13 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Hitehpatil/hitehpatil/main/assets/banner.png" alt="Hitesh Patil AI and systems banner" width="100%" />
+<a href="https://github.com/Hitehpatil/hitehpatil">
+  <img src="https://github.com/Hitehpatil/hitehpatil/blob/main/assets/banner.png?raw=true" alt="Hitesh Patil AI and systems banner" width="100%" />
+</a>
 
 # Hitesh Patil
 **AI Agents & MCP Systems · Full-Stack Engineering · SQL & BI Analytics**
 
-<img src="https://raw.githubusercontent.com/Hitehpatil/hitehpatil/main/assets/ai-core.gif" alt="Animated AI agent core" width="220" />
+<img src="https://github.com/Hitehpatil/hitehpatil/blob/main/assets/ai-core.gif?raw=true" alt="Animated AI agent core" width="220" />
 
 <br />
 
